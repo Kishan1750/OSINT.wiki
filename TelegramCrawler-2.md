@@ -1,4 +1,3 @@
-# Telegram Crawler Wiki
 ## Introduction
 The Telegram Crawler is a versatile Python-based script that empowers users to interact with the Telegram API and efficiently extract media files from Telegram channels and groups. This crawler serves as a valuable tool for Telegram users, enabling them to access and manage media content from various chats with ease.
 
